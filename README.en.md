@@ -13,8 +13,8 @@ Bring your own textbooks (BYO) · Static learning site · Grammar/vocab/exam bui
 </p>
 
 <p>
-  <a href="README.md">日本語</a> ·
-  <a href="README.zh-CN.md">中文说明</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.md">中文说明</a> ·
   <a href="#structure">Structure</a> ·
   <a href="#quick-start">Quick Start</a>
 </p>
@@ -31,6 +31,8 @@ Bring your own textbooks (BYO) · Static learning site · Grammar/vocab/exam bui
     <td align="center"><sub><b>Writing Templates</b><br/>Save key sentences for practice</sub></td>
   </tr>
 </table>
+
+<sub>*Note: Screenshots show the Chinese-speaker learner UI (learning content is Japanese).*</sub>
 
 </div>
 
