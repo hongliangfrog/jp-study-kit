@@ -1,0 +1,23 @@
+# Copyrighted textbooks, extracted media & large archives (bring your own)
+pdf/
+books/
+site/books/
+site/media/
+*.pdf
+*.zip
+*.tar.zst
+*.tar.gz
+*.onnx
+
+# Local environments, models & caches
+.venv/
+tools/.venv/
+tools/models/
+tools/vendor/
+__pycache__/
+*.py[cod]
+.kiro/
+.vscode/
+.idea/
+secret.json
+.env
