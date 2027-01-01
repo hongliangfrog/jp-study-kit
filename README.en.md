@@ -1,6 +1,6 @@
 <div align="center">
 
-# jp-study-kit
+# jp-study-kit (Kotonoha Town)
 
 **Open-source Japanese learning site framework, course production specs & local AI tutor toolchain**  
 Bring your own textbooks (BYO) · Static learning site · Grammar/vocab/exam builders · Production SOP & prompts
@@ -13,10 +13,24 @@ Bring your own textbooks (BYO) · Static learning site · Grammar/vocab/exam bui
 </p>
 
 <p>
-  <a href="README.md">中文说明</a> ·
+  <a href="README.md">日本語</a> ·
+  <a href="README.zh-CN.md">中文说明</a> ·
   <a href="#structure">Structure</a> ·
   <a href="#quick-start">Quick Start</a>
 </p>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/assets/jp-words.png" width="260" alt="Vocabulary Flashcards" /></td>
+    <td align="center"><img src="docs/assets/jp-grammar.png" width="260" alt="Grammar Conjugation Table" /></td>
+    <td align="center"><img src="docs/assets/jp-writing.png" width="260" alt="Writing Templates" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Vocabulary Flashcards</b><br/>Clean, focused spaced review</sub></td>
+    <td align="center"><sub><b>Grammar Table</b><br/>Furigana &amp; tap-to-listen examples</sub></td>
+    <td align="center"><sub><b>Writing Templates</b><br/>Save key sentences for practice</sub></td>
+  </tr>
+</table>
 
 </div>
 
@@ -29,7 +43,7 @@ Bring your own textbooks (BYO) · Static learning site · Grammar/vocab/exam bui
 ```text
 site/             Static Japanese learning web app source (js, css, vendor, data)
 tools/            Lesson, vocabulary, grammar & exam builder scripts + local server
-docs/specs/       Course production SOPs, upgrade plans, study guides & prompt library (Chinese)
+docs/specs/       Course production SOPs, upgrade plans, study guides & prompt library
 课程导航.html      Course navigation template
 启动AI助教.sh      Optional local AI tutor launcher
 ```
