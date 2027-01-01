@@ -1,9 +1,9 @@
 <div align="center">
 
-# jp-study-kit（言の葉町）
+# 日语学习与课件生产工具套件（jp-study-kit · 言の葉町）
 
-**オープンソースの日本語学習サイト基盤・教材制作SOP・ローカルAIチューターツール群**  
-教材は各自準備（BYO）· 静的学習サイト · 単語/文法/試験ビルダー · 制作標準仕様書とプロンプト集
+**开源的日语学习网站框架、课件自动化生产规范与本地 AI 助教工具链**  
+自备教材（BYO）· 静态学习站 · 语法/词汇/真题构建脚本 · 课件生产总规范与提示词库
 
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="License MIT" /></a>
@@ -13,22 +13,22 @@
 </p>
 
 <p>
-  <a href="README.zh-CN.md">中文说明</a> ·
+  <a href="README.ja.md">日本語</a> ·
   <a href="README.en.md">English</a> ·
-  <a href="#構成">構成</a> ·
-  <a href="#クイックスタート">クイックスタート</a>
+  <a href="#目录结构">目录结构</a> ·
+  <a href="#快速开始">快速开始</a>
 </p>
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/assets/jp-words.png" width="260" alt="単語フラッシュカード" /></td>
-    <td align="center"><img src="docs/assets/jp-grammar.png" width="260" alt="文法活用一覧（ふりがな付き）" /></td>
-    <td align="center"><img src="docs/assets/jp-writing.png" width="260" alt="作文テンプレート・お気に入り" /></td>
+    <td align="center"><img src="docs/assets/jp-words.png" width="260" alt="单词屋闪卡" /></td>
+    <td align="center"><img src="docs/assets/jp-grammar.png" width="260" alt="语法变形总表" /></td>
+    <td align="center"><img src="docs/assets/jp-writing.png" width="260" alt="写作模板与收藏" /></td>
   </tr>
   <tr>
-    <td align="center"><sub><b>単語フラッシュカード</b><br/>シンプルで集中できる復習体験</sub></td>
-    <td align="center"><sub><b>文法・活用一覧</b><br/>ふりがな表示と音声再生に対応</sub></td>
-    <td align="center"><sub><b>作文テンプレート</b><br/>重要表現の保存と実践練習</sub></td>
+    <td align="center"><sub><b>单词屋 · 闪卡</b><br/>简洁专注的翻面复习体验</sub></td>
+    <td align="center"><sub><b>语法工坊 · 总表</b><br/>假名注音与点读发声</sub></td>
+    <td align="center"><sub><b>写作模板 · 收藏</b><br/>高频句型收藏与原稿纸练习</sub></td>
   </tr>
 </table>
 
@@ -36,27 +36,24 @@
 
 ---
 
-> ⚠️ **著作権について**：本リポジトリには、著作権保護された教材 PDF・スキャン画像・音声/動画メディア・配布アーカイブは**一切含まれていません**。学習サイトのフロントエンド基盤、Python 生成ツール群、AI チューター起動スクリプト、教材制作仕様書・プロンプト集のみを公開しています。
+> ⚠️ **版权声明**：本仓库**不包含**任何受版权保护的教材 PDF、扫描页、衍生音视频或成品压缩包。仅开源**学习站前端框架、自动化生成工具链、AI 助教脚本与课程生产规范/提示词**。
 
-## 構成
+## 目录结构
 
 ```text
-site/             日本語学習サイト（HTML / CSS / JS / data）
-tools/            課・単語・文法・試験データの生成スクリプトとローカルサーバー
-docs/specs/       教材制作標準仕様書・改善案・学習計画・プロンプト集
-课程导航.html      コースナビゲーションテンプレート
-启动AI助教.sh      ローカル AI チューター起動スクリプト（任意）
+site/             日语学习站前端源码（js、css、vendor、data）
+tools/            课程/词汇/语法/真题构建脚本、本地服务与测试
+docs/specs/       独家课件生产总规范、课程形态升级方案、学习方案与提示词
+课程导航.html      课程总览导航入口模板
+启动AI助教.sh      本地 AI 助教服务启动脚本（可选）
 ```
 
-## クイックスタート
+## 快速开始
 
-1. **ローカルでサイトをプレビュー**
-   ```bash
-   python3 -m http.server 8000 --directory site
-   ```
-2. **教材データの生成（各自で教材を準備後）**
-   `tools/` 内の `build_lessons.py` / `build_words.py` / `build_gkgrammar.py` / `build_exam.py` を実行してデータを生成します。
+```bash
+python3 -m http.server 8000 --directory site
+```
 
-## ライセンス
+## 开源协议
 
 [MIT License](LICENSE)
